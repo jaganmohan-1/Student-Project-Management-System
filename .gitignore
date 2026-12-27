@@ -1,0 +1,14 @@
+node_modules/
+.env
+.env.*
+!.env.example
+dist/
+coverage/
+uploads/*
+!uploads/.gitkeep
+server/data/*.json
+server/prisma/dev.db
+server/prisma/dev.db-journal
+*.log
+.DS_Store
+.vscode/settings.json

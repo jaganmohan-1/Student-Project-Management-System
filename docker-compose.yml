@@ -1,0 +1,16 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: projecthub-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: projecthub
+      POSTGRES_USER: projecthub
+      POSTGRES_PASSWORD: projecthub_dev_password
+    ports:
+      - "5432:5432"
+    volumes:
+      - projecthub-postgres-data:/var/lib/postgresql/data
+
+volumes:
+  projecthub-postgres-data:
